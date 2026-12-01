@@ -1,0 +1,28 @@
+# Secrets & keys — never commit
+identity.pem
+*.pem
+*.key
+passphrase.txt
+passphrase*
+*.secret
+*secret*.txt
+*secret*.json
+*.token
+*token*.txt
+.env
+.env.*
+*.env
+.git-credentials
+credentials*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
