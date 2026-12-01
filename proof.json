@@ -1,0 +1,10 @@
+{
+    "schema": "technocore-contribution-proof-v2",
+    "artifact_url": "https://github.com/hhuy780/technocore-did-menu-vi",
+    "commit": "3ae27fc3176db7dd50e510f0f0b4e8db3c2990ab",
+    "did": "did:key:z6MkriMUswD7mzH1r6uuNWFa3EecraXa1zoowUY3qcyvZ5Rv",
+    "issued_at": 1796145259,
+    "expires_at": 1803921259,
+    "nonce": "e010f59794cff1895bceacaba40d0e7b",
+    "signature": "tJGGd28Hznapfn9Enmw8eR_65-ExEB8Wt1TqQFjw9oxrJVLN5K45egG_ZoSMLrY9tB9Zv7f8ZVp1rtr1fnN4Ag"
+}
